@@ -1,0 +1,5 @@
+C:/Users/alumnoVIDEO/Desktop/Realidad Virtual/xr3yferjim470/.utmp/RelWithDebInfo/6s3i5fk1/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/alumnoVIDEO/Desktop/Realidad Virtual/xr3yferjim470/.utmp/RelWithDebInfo/6s3i5fk1/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/alumnoVIDEO/Desktop/Realidad Virtual/xr3yferjim470/.utmp/RelWithDebInfo/6s3i5fk1/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/alumnoVIDEO/Desktop/Realidad Virtual/xr3yferjim470/.utmp/RelWithDebInfo/6s3i5fk1/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/alumnoVIDEO/Desktop/Realidad Virtual/xr3yferjim470/.utmp/RelWithDebInfo/6s3i5fk1/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
