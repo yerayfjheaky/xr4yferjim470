@@ -24,7 +24,7 @@ public class GameInputController : MonoBehaviour
 
     void Update()
     {
-        // Trigger izquierdo -> Spot Light
+        // Trigger izquierdo -> encender/apagar Spot Light
         if (OVRInput.GetDown(OVRInput.Button.PrimaryIndexTrigger))
         {
             spotOn = !spotOn;
@@ -37,7 +37,7 @@ public class GameInputController : MonoBehaviour
             SetText("Trigger izquierdo");
         }
 
-        // Grip izquierdo -> Directional Light
+        // Grip izquierdo -> encender/apagar Directional Light
         if (OVRInput.GetDown(OVRInput.Button.PrimaryHandTrigger))
         {
             directionalOn = !directionalOn;
@@ -50,7 +50,7 @@ public class GameInputController : MonoBehaviour
             SetText("Grip izquierdo");
         }
 
-        // Trigger derecho -> Disparo
+        // Trigger derecho -> disparar
         if (OVRInput.GetDown(OVRInput.Button.SecondaryIndexTrigger))
         {
             if (shootController != null)
@@ -61,7 +61,7 @@ public class GameInputController : MonoBehaviour
             SetText("Trigger derecho");
         }
 
-        // Grip derecho -> Sonido ON/OFF
+        // Grip derecho -> encender/apagar sonido ambiente
         if (OVRInput.GetDown(OVRInput.Button.SecondaryHandTrigger))
         {
             if (ambientAudio != null)
