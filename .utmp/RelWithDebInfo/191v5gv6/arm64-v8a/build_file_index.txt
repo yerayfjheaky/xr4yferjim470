@@ -1,2 +1,0 @@
-C:\Users\alumnoVIDEO\Desktop\Realidad Virtual\xr3yferjim470\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
-C:\Users\alumnoVIDEO\Desktop\Realidad Virtual\xr3yferjim470\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
